@@ -53,7 +53,7 @@ Reported timings use the experimental code preserved at tag
 `hpc-experiments-20261104-v3`. The current distribution includes a documented
 empty-row pointer repair made after those experiments. See
 [PROVENANCE.md](PROVENANCE.md) for source identity, validation, build settings
-and limitations. LEMON was an independent oracle, not a library dependency.
+and limitations. LEMON was an independent oracle to confirm the maximum matching weight for all graphs.
 
 ## Citation
 
