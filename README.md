@@ -7,6 +7,9 @@ Edmonds and Gabow solve maximum-weight matching. Scaling implements the Hybrid
 algorithm of Ran Duan, Seth Pettie and Hsin-Hao Su for maximum-weight perfect
 matching.
 
+Paper: [An Experimental Evaluation of Maximum Weighted Matching Algorithms:
+Edmonds, Gabow, and Scaling on General Graphs](https://arxiv.org/abs/2611.36531).
+
 ## Code
 
 | Algorithm | Public function | Implementation |
@@ -51,6 +54,20 @@ Reported timings use the experimental code preserved at tag
 empty-row pointer repair made after those experiments. See
 [PROVENANCE.md](PROVENANCE.md) for source identity, validation, build settings
 and limitations. LEMON was an independent oracle, not a library dependency.
+
+## Citation
+
+```bibtex
+@misc{alfaraj2026experimental,
+  title={An Experimental Evaluation of Maximum Weighted Matching Algorithms: Edmonds, Gabow, and Scaling on General Graphs},
+  author={Abdulaziz Alfaraj and Ahmed Al-Herz},
+  year={2026},
+  eprint={2611.36531},
+  archivePrefix={arXiv},
+  primaryClass={cs.DS},
+  url={https://arxiv.org/abs/2611.36531}
+}
+```
 
 ## License
 
