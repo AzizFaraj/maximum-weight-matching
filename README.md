@@ -3,8 +3,7 @@
 C++17 research implementations of [Edmonds (GMG-style)][edmonds-paper], [Gabow][gabow-paper]
 and [Scaling][scaling-paper] for weighted undirected graphs.
 
-Edmonds and Gabow solve maximum-weight matching. Gabow uses a supporting
-forest with [constant-time nearest-common-ancestor queries](src/classic/bounded_section4_nca.h).
+Edmonds and Gabow solve maximum-weight matching.
 Scaling implements the Hybrid algorithm of Ran Duan, Seth Pettie and Hsin-Hao
 Su for maximum-weight perfect matching.
 
