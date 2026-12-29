@@ -1,42 +1,1232 @@
 {
-  "schema": "mwm-frozen-kernel-sources-v1",
-  "source_state": "e3f3b6710393c25e2512812beec6aa1d024f17e5+shared-membership-reuse-e33a6f4c4886",
-  "frozen_package": "hpc_mwm_full_peredge_20261104_v3",
-  "files": [
-    {"path":"src/classic/BhpItmAndValIdxdMaxPriQue.h","hpc_path":"frozen/include/BhpItmAndValIdxdMaxPriQue.h","sha256":"a5435060897aa558ebf36134458be669d20975a54c53e28b4ac48c096f5ba545"},
-    {"path":"src/classic/BhpItmAndValIdxdMinPriQue.h","hpc_path":"frozen/include/BhpItmAndValIdxdMinPriQue.h","sha256":"4eb06471529c95a94a19b312deb6cde79090267fa1726828c48b9968c591857c"},
-    {"path":"src/classic/BlossomMerging.h","hpc_path":"candidate/BlossomMerging.h","sha256":"306c7110fbb05cb82b09149c58a20d6e4398ac88bb93ecc8193de8986c2e0471"},
-    {"path":"src/classic/ConcatenableQueue.h","hpc_path":"candidate/ConcatenableQueue.h","sha256":"a061ad977bf08cf1489b8e165ba1f16b1785b29dad22b8876ba98d6df71d59ad"},
-    {"path":"src/classic/dominant_membership_merge.h","hpc_path":"candidate/dominant_membership_merge.h","sha256":"5471fda1520b1a91bda7ba1f2db4ee8bfe2c432007424155b2e0ce7c5f2ec984"},
-    {"path":"src/classic/DynamicNCA.h","hpc_path":"frozen/include/DynamicNCA.h","sha256":"2b4c00659352e23fb3d6c44f85d160f4964057f42470aa3aebc63566174d3be0"},
-    {"path":"src/classic/FibonacciHeap.h","hpc_path":"frozen/include/FibonacciHeap.h","sha256":"dc9d5876c4b90de4729811bd47dcdd7ef658a5e121a4fb1bd6b6f5b4118af0db"},
-    {"path":"src/classic/FrontierMembership.h","hpc_path":"candidate/FrontierMembership.h","sha256":"fb3845f45ac1c728353fee11444a15ad915788f31a1c65a82b0de8f05033fa90"},
-    {"path":"src/classic/GabowFrontierAudit.h","hpc_path":"candidate/GabowFrontierAudit.h","sha256":"bca0e7e6f17a3f2307238d71e69252779999497983b0a9b534b576e605ad5153"},
-    {"path":"src/classic/LargestReuseAudit.h","hpc_path":"candidate/LargestReuseAudit.h","sha256":"d365f3a721f1e12e4f55c2c8e6f57d11910314015ceee31c387833bd3b81b5aa"},
-    {"path":"src/classic/LstItmAndValIdxdMaxPriQue.h","hpc_path":"frozen/include/LstItmAndValIdxdMaxPriQue.h","sha256":"918a50505f01e75042cf269c762e4eb0e36f0f9c7bcf3466b59ea26a80e08349"},
-    {"path":"src/classic/LstItmAndValIdxdMinPriQue.h","hpc_path":"frozen/include/LstItmAndValIdxdMinPriQue.h","sha256":"301245e07210f8a16b9befdd643b64cee2b3e0b5b65b6035a866fc3b53e3fed7"},
-    {"path":"src/classic/LstItmIdxdQue.h","hpc_path":"frozen/include/LstItmIdxdQue.h","sha256":"674bcb4ea38c51e5d2a17c1cbc727711e514de1805d50f649df742cc9c4a855c"},
-    {"path":"src/classic/LstItmQue.h","hpc_path":"frozen/include/LstItmQue.h","sha256":"bb9fdf2bc7a8de0694bbb7ae946377a67509072c4046ebfc6a31fa8fb472fd2a"},
-    {"path":"src/classic/LstItmStk.h","hpc_path":"frozen/include/LstItmStk.h","sha256":"264ab1bf988553b81ad0982586880a6dbe218b5ea5ee98ab436006722c0198ae"},
-    {"path":"src/classic/MatchingEngine.h","hpc_path":"candidate/MatchingEngine.h","sha256":"92280d1126945315578b84ab13f5236b1cd9bb4cecd912d9c80e547da4129fc2"},
-    {"path":"src/classic/MembershipReuseAudit.h","hpc_path":"candidate/MembershipReuseAudit.h","sha256":"99ba5bb1c82c7b1f1746ea6565a1173f8176707bba2776c49157e8e2f58a02de"},
-    {"path":"src/classic/MonotoneSupport.inc","hpc_path":"candidate/MonotoneSupport.inc","sha256":"dc91acde13d853383ff4ed56ec0ffa516af03bf5c3b7d0fc02eec938c9a32c26"},
-    {"path":"src/classic/MonotoneSupportAudit.h","hpc_path":"candidate/MonotoneSupportAudit.h","sha256":"30e7984e2266efe96ed01f83cf3b1f99d93cb326bc427f28d9051a491bc9613c"},
-    {"path":"src/classic/QueuedRowPopulation.h","hpc_path":"candidate/QueuedRowPopulation.h","sha256":"5ea69e6fbbe9357a3f56b4addc326aa70aa8d99e490e9b6076a19c6aeaf9340b"},
-    {"path":"src/classic/Timer.h","hpc_path":"frozen/include/Timer.h","sha256":"60e4c9a818728b3dd5c0c8367837abc456d9c0f6fec46b0584ba1ce1e4edb11b"},
-    {"path":"src/classic/TwinCleanupAudit.h","hpc_path":"candidate/TwinCleanupAudit.h","sha256":"52d58b28008d7cbb45e62ded7887cfc38e56e7db4592a9281902887bff7c5b09"},
-    {"path":"src/classic/VecItmQue.h","hpc_path":"frozen/include/VecItmQue.h","sha256":"45b84e8262848f0276d6b7924b8d08569f2fb0c95c040d8629092e35de0e02fa"},
-    {"path":"src/classic/VecItmStk.h","hpc_path":"frozen/include/VecItmStk.h","sha256":"490bea112d5a2ff90309421a8d27c2f13af7b7e22f8883303a0e83debddd766c"},
-    {"path":"src/scaling/BinaryEventHeap.h","hpc_path":"frozen/include/BinaryEventHeap.h","sha256":"8296f1c0df3d521ec14b2da5f9fcdb47cb1e398c2671f1551844f26ea574cfba"},
-    {"path":"src/scaling/BucketPQ.h","hpc_path":"frozen/include/BucketPQ.h","sha256":"1abc93fc59c313c6f9aa4e0113a6fd2e72f707a2e8a0cc336ec21c135ada9c3b"},
-    {"path":"src/scaling/ScalingFastMWPM.h","hpc_path":"frozen/include/ScalingFastMWPM.h","sha256":"3d949e92d0f2aa7f48f0c3323d219b8b545797d816547f558a176c7fdf68c6c5"},
-    {"path":"src/scaling/ScalingMatching.h","hpc_path":"frozen/include/ScalingMatching.h","sha256":"0a6a77185bcbc87a7700485cb09962ab0561cbf0b8e8afb533b84bfcef49d857"},
-    {"path":"src/scaling/ScalingS5Engine.h","hpc_path":"frozen/include/ScalingS5Engine.h","sha256":"e26f04fc685b721fca9b62898b5d30cc7897fe32a08e4976afc00fdef478d6cb"},
-    {"path":"src/scaling/SplitFindmin.h","hpc_path":"frozen/include/SplitFindmin.h","sha256":"37cdd80daa1a74f466b7894a641032b5c3d847b159c1f9d48efada4d86b84177"},
-    {"path":"include/Functional.h","hpc_path":"frozen/include/Functional.h","sha256":"d1de541ed3ac4e834c5af96becc0f452bf1c4c75f968f6517ec62b6c3b4d8fcf"},
-    {"path":"include/Graph.h","hpc_path":"frozen/include/Graph.h","sha256":"ee6e2b6a1292cf5f4a823e84d094218b1a604695dc64409210788eaa2b1c1d7f"},
-    {"path":"include/Types.h","hpc_path":"frozen/include/Types.h","sha256":"274dbcb09808b8b1f68f43c374b87898e4ad3fa88d765d655e5fc6170c94789f"},
-    {"path":"include/Utility.h","hpc_path":"frozen/include/Utility.h","sha256":"ff6bd7d17b6ff6dcf9514af71bc5f7461574c4c88285e2ec1cbca3c6fc0b8c69"},
-    {"path":"src/Graph.cc","hpc_path":"frozen/src/Graph.cc","sha256":"93de3da246b2539e991278b29a078561b581246014fbb2058de0dedd44dd6f0a"}
-  ]
+  "archive_sha256": "d89c4b75d17a059687211c401d6524a4f5028843d193df999d618fcd6aab863b",
+  "compiler": {
+    "sha256": "8027246ecc4d68c416080bc9055b693685c8c3803e82e849c90cff61edb8260d",
+    "target": "x86_64-redhat-linux",
+    "version": "11.4.1"
+  },
+  "files": {
+    "bench/classic_event_trace.h": {
+      "path": "experiments/bench/classic_event_trace.h",
+      "sha256": "9c65caed9e6272eddb62ede390b58aa4a13d909a9c84b2db717ef32515c6b04f"
+    },
+    "bench/scaling_metrics.h": {
+      "path": "experiments/bench/scaling_metrics.h",
+      "sha256": "84b51d353035bd162db08f230e7270f3984e4f67378c826feac4719d49f08137"
+    },
+    "bench/suite_b_matrix_market.h": {
+      "path": "experiments/bench/suite_b_matrix_market.h",
+      "sha256": "bec7e3edf8745c4f14029baeb93551a35b43de3da82553a6ec3332174d7069b5"
+    },
+    "compact/bounded_section4_nca.h": {
+      "path": "src/classic/bounded_section4_nca.h",
+      "sha256": "91ba39487a4c6915c69814e0d90ef29f9fe71935e9cb41e50db4e7b74cf99d84"
+    },
+    "compact/fat_preorder_macro.h": {
+      "path": "src/classic/fat_preorder_macro.h",
+      "sha256": "d48863d45ca43cd43bc7b84b491f77f2bc0ff057cec8ea86c76f891e75468dba"
+    },
+    "compact/section4_nca.h": {
+      "path": "src/classic/section4_nca.h",
+      "sha256": "6c04d17dafb4779bee534bb62056780b6e95f7911873c143b55c41e2d6e7f576"
+    },
+    "driver/clean.cc": {
+      "path": "experiments/driver/clean.cc",
+      "sha256": "49ee3d1690e4bd2095ab734681b6026e87c95f0afbad2251c4107040baec5492"
+    },
+    "driver/clean_base.cc": {
+      "path": "experiments/driver/clean_base.cc",
+      "sha256": "10cd1138f100b75b872d1c3617888e009ba3e793ba40bae1d49f146e927a1081"
+    },
+    "driver/cpu_audit.h": {
+      "path": "experiments/driver/cpu_audit.h",
+      "sha256": "1773e63ac7898e1e22cd6021a86e4865c70f71b17e504f58557912a439adb3d7"
+    },
+    "driver/independent.cc": {
+      "path": "experiments/driver/independent.cc",
+      "sha256": "47ea9c31533631979fc55c7beaff86bad172ee0b08cd5a88f4b6cea5c7e1047c"
+    },
+    "driver/input_router.h": {
+      "path": "experiments/driver/input_router.h",
+      "sha256": "91ccddf8e5cb5c225e3af361c159075705f94931f82ac402ac317ead7edbcab4"
+    },
+    "driver/logical.cc": {
+      "path": "experiments/driver/logical.cc",
+      "sha256": "b8895a7cb5f18273a783f500c73524b425843c604257853a7b33bcd5eedfd0c5"
+    },
+    "driver/measurement.cc": {
+      "path": "experiments/driver/measurement.cc",
+      "sha256": "4799b984c5ba20016a087f48de8565ecd6130c79a9f89733a48977f033baadad"
+    },
+    "driver/measurement_modes.cc": {
+      "path": "experiments/driver/measurement_modes.cc",
+      "sha256": "05f27728653acbc6d59fd1f0fa442f870a25cc29ab43723b6df7ff51d167033d"
+    },
+    "driver/oracle_base.cc": {
+      "path": "experiments/driver/oracle_base.cc",
+      "sha256": "bdbbbf742d2bd106f8e4c232aa2660a81b5793043da1856be6f9766d3b4b2751"
+    },
+    "driver/trace_base.cc": {
+      "path": "experiments/driver/trace_base.cc",
+      "sha256": "5e4aab6023e004a95b6bddc63964455bc70eac661ec5a3da0b3c9d43ed273bd4"
+    },
+    "fixtures/eligible.mtx": {
+      "path": "experiments/fixtures/eligible.mtx",
+      "sha256": "21bd2ecefa590ca6f310ab8bd97ad7868b24c328f14e4b8dcc8bb644cccf6a8f"
+    },
+    "include/BhpItmAndValIdxdMaxPriQue.h": {
+      "path": "src/classic/BhpItmAndValIdxdMaxPriQue.h",
+      "sha256": "a5435060897aa558ebf36134458be669d20975a54c53e28b4ac48c096f5ba545"
+    },
+    "include/BhpItmAndValIdxdMinPriQue.h": {
+      "path": "src/classic/BhpItmAndValIdxdMinPriQue.h",
+      "sha256": "4eb06471529c95a94a19b312deb6cde79090267fa1726828c48b9968c591857c"
+    },
+    "include/BinaryEventHeap.h": {
+      "path": "src/scaling/BinaryEventHeap.h",
+      "sha256": "8296f1c0df3d521ec14b2da5f9fcdb47cb1e398c2671f1551844f26ea574cfba"
+    },
+    "include/BlossomMerging.h": {
+      "path": "src/classic/BlossomMerging.h",
+      "sha256": "306c7110fbb05cb82b09149c58a20d6e4398ac88bb93ecc8193de8986c2e0471"
+    },
+    "include/BucketPQ.h": {
+      "path": "src/scaling/BucketPQ.h",
+      "sha256": "1abc93fc59c313c6f9aa4e0113a6fd2e72f707a2e8a0cc336ec21c135ada9c3b"
+    },
+    "include/ConcatenableQueue.h": {
+      "path": "src/classic/ConcatenableQueue.h",
+      "sha256": "a061ad977bf08cf1489b8e165ba1f16b1785b29dad22b8876ba98d6df71d59ad"
+    },
+    "include/DynamicNCA.h": {
+      "path": "src/classic/DynamicNCA.h",
+      "sha256": "2b4c00659352e23fb3d6c44f85d160f4964057f42470aa3aebc63566174d3be0"
+    },
+    "include/FibonacciHeap.h": {
+      "path": "src/classic/FibonacciHeap.h",
+      "sha256": "dc9d5876c4b90de4729811bd47dcdd7ef658a5e121a4fb1bd6b6f5b4118af0db"
+    },
+    "include/FrontierMembership.h": {
+      "path": "src/classic/FrontierMembership.h",
+      "sha256": "fb3845f45ac1c728353fee11444a15ad915788f31a1c65a82b0de8f05033fa90"
+    },
+    "include/Functional.h": {
+      "path": "include/Functional.h",
+      "sha256": "d1de541ed3ac4e834c5af96becc0f452bf1c4c75f968f6517ec62b6c3b4d8fcf"
+    },
+    "include/GabowFrontierAudit.h": {
+      "path": "src/classic/GabowFrontierAudit.h",
+      "sha256": "bca0e7e6f17a3f2307238d71e69252779999497983b0a9b534b576e605ad5153"
+    },
+    "include/Graph.h": {
+      "path": "include/Graph.h",
+      "sha256": "ee6e2b6a1292cf5f4a823e84d094218b1a604695dc64409210788eaa2b1c1d7f"
+    },
+    "include/LargestReuseAudit.h": {
+      "path": "src/classic/LargestReuseAudit.h",
+      "sha256": "d365f3a721f1e12e4f55c2c8e6f57d11910314015ceee31c387833bd3b81b5aa"
+    },
+    "include/LstItmAndValIdxdMaxPriQue.h": {
+      "path": "src/classic/LstItmAndValIdxdMaxPriQue.h",
+      "sha256": "918a50505f01e75042cf269c762e4eb0e36f0f9c7bcf3466b59ea26a80e08349"
+    },
+    "include/LstItmAndValIdxdMinPriQue.h": {
+      "path": "src/classic/LstItmAndValIdxdMinPriQue.h",
+      "sha256": "301245e07210f8a16b9befdd643b64cee2b3e0b5b65b6035a866fc3b53e3fed7"
+    },
+    "include/LstItmIdxdQue.h": {
+      "path": "src/classic/LstItmIdxdQue.h",
+      "sha256": "674bcb4ea38c51e5d2a17c1cbc727711e514de1805d50f649df742cc9c4a855c"
+    },
+    "include/LstItmQue.h": {
+      "path": "src/classic/LstItmQue.h",
+      "sha256": "bb9fdf2bc7a8de0694bbb7ae946377a67509072c4046ebfc6a31fa8fb472fd2a"
+    },
+    "include/LstItmStk.h": {
+      "path": "src/classic/LstItmStk.h",
+      "sha256": "264ab1bf988553b81ad0982586880a6dbe218b5ea5ee98ab436006722c0198ae"
+    },
+    "include/MatchingEngine.h": {
+      "path": "src/classic/MatchingEngine.h",
+      "sha256": "1ba50a8ef792bb3a157059e6733e8d8359cbb8fa779170edf20576170fbf2660"
+    },
+    "include/MembershipReuseAudit.h": {
+      "path": "src/classic/MembershipReuseAudit.h",
+      "sha256": "99ba5bb1c82c7b1f1746ea6565a1173f8176707bba2776c49157e8e2f58a02de"
+    },
+    "include/MonotoneSupport.inc": {
+      "path": "src/classic/MonotoneSupport.inc",
+      "sha256": "ba194e7db0997a77a251834a13c9efe6ab32efd5776705960984d3972f3853c5"
+    },
+    "include/MonotoneSupportAudit.h": {
+      "path": "src/classic/MonotoneSupportAudit.h",
+      "sha256": "30e7984e2266efe96ed01f83cf3b1f99d93cb326bc427f28d9051a491bc9613c"
+    },
+    "include/QueuedRowPopulation.h": {
+      "path": "src/classic/QueuedRowPopulation.h",
+      "sha256": "5ea69e6fbbe9357a3f56b4addc326aa70aa8d99e490e9b6076a19c6aeaf9340b"
+    },
+    "include/ScalingFastMWPM.h": {
+      "path": "src/scaling/ScalingFastMWPM.h",
+      "sha256": "3d949e92d0f2aa7f48f0c3323d219b8b545797d816547f558a176c7fdf68c6c5"
+    },
+    "include/ScalingMatching.h": {
+      "path": "src/scaling/ScalingMatching.h",
+      "sha256": "0a6a77185bcbc87a7700485cb09962ab0561cbf0b8e8afb533b84bfcef49d857"
+    },
+    "include/ScalingS5Engine.h": {
+      "path": "src/scaling/ScalingS5Engine.h",
+      "sha256": "e26f04fc685b721fca9b62898b5d30cc7897fe32a08e4976afc00fdef478d6cb"
+    },
+    "include/SplitFindmin.h": {
+      "path": "src/scaling/SplitFindmin.h",
+      "sha256": "37cdd80daa1a74f466b7894a641032b5c3d847b159c1f9d48efada4d86b84177"
+    },
+    "include/Stats.h": {
+      "path": "src/classic/Stats.h",
+      "sha256": "c2840705a054697ad7b7ad95e46a368bf9b03c6082c70f72ee43f21ea560a596"
+    },
+    "include/Timer.h": {
+      "path": "src/classic/Timer.h",
+      "sha256": "60e4c9a818728b3dd5c0c8367837abc456d9c0f6fec46b0584ba1ce1e4edb11b"
+    },
+    "include/TwinCleanupAudit.h": {
+      "path": "src/classic/TwinCleanupAudit.h",
+      "sha256": "52d58b28008d7cbb45e62ded7887cfc38e56e7db4592a9281902887bff7c5b09"
+    },
+    "include/Types.h": {
+      "path": "include/Types.h",
+      "sha256": "274dbcb09808b8b1f68f43c374b87898e4ad3fa88d765d655e5fc6170c94789f"
+    },
+    "include/Utility.h": {
+      "path": "include/Utility.h",
+      "sha256": "ff6bd7d17b6ff6dcf9514af71bc5f7461574c4c88285e2ec1cbca3c6fc0b8c69"
+    },
+    "include/VecItmQue.h": {
+      "path": "src/classic/VecItmQue.h",
+      "sha256": "45b84e8262848f0276d6b7924b8d08569f2fb0c95c040d8629092e35de0e02fa"
+    },
+    "include/VecItmStk.h": {
+      "path": "src/classic/VecItmStk.h",
+      "sha256": "490bea112d5a2ff90309421a8d27c2f13af7b7e22f8883303a0e83debddd766c"
+    },
+    "include/dominant_membership_merge.h": {
+      "path": "src/classic/dominant_membership_merge.h",
+      "sha256": "5471fda1520b1a91bda7ba1f2db4ee8bfe2c432007424155b2e0ce7c5f2ec984"
+    },
+    "input/suite_a_matrix_market.h": {
+      "path": "experiments/input/suite_a_matrix_market.h",
+      "sha256": "86f82da527dd5b1b846f8a1c9d0c8c4c770e7e45e45a063c423e67e7b932f8b4"
+    },
+    "observed/include/BhpItmAndValIdxdMaxPriQue.h": {
+      "path": "src/classic/BhpItmAndValIdxdMaxPriQue.h",
+      "sha256": "a5435060897aa558ebf36134458be669d20975a54c53e28b4ac48c096f5ba545"
+    },
+    "observed/include/BhpItmAndValIdxdMinPriQue.h": {
+      "path": "src/classic/BhpItmAndValIdxdMinPriQue.h",
+      "sha256": "4eb06471529c95a94a19b312deb6cde79090267fa1726828c48b9968c591857c"
+    },
+    "observed/include/BinaryEventHeap.h": {
+      "path": "src/scaling/BinaryEventHeap.h",
+      "sha256": "8296f1c0df3d521ec14b2da5f9fcdb47cb1e398c2671f1551844f26ea574cfba"
+    },
+    "observed/include/BlossomMerging.h": {
+      "path": "src/classic/BlossomMerging.h",
+      "sha256": "306c7110fbb05cb82b09149c58a20d6e4398ac88bb93ecc8193de8986c2e0471"
+    },
+    "observed/include/BucketPQ.h": {
+      "path": "src/scaling/BucketPQ.h",
+      "sha256": "1abc93fc59c313c6f9aa4e0113a6fd2e72f707a2e8a0cc336ec21c135ada9c3b"
+    },
+    "observed/include/ClassicMeasurement.h": {
+      "path": "experiments/observed/include/ClassicMeasurement.h",
+      "sha256": "874ad48db6ab249c80d3e6fb29dbd7d41e87722e37faa5f3cdd00d4aab3650a9"
+    },
+    "observed/include/ConcatenableQueue.h": {
+      "path": "src/classic/ConcatenableQueue.h",
+      "sha256": "a061ad977bf08cf1489b8e165ba1f16b1785b29dad22b8876ba98d6df71d59ad"
+    },
+    "observed/include/FibonacciHeap.h": {
+      "path": "src/classic/FibonacciHeap.h",
+      "sha256": "dc9d5876c4b90de4729811bd47dcdd7ef658a5e121a4fb1bd6b6f5b4118af0db"
+    },
+    "observed/include/FrontierMembership.h": {
+      "path": "src/classic/FrontierMembership.h",
+      "sha256": "fb3845f45ac1c728353fee11444a15ad915788f31a1c65a82b0de8f05033fa90"
+    },
+    "observed/include/Functional.h": {
+      "path": "include/Functional.h",
+      "sha256": "d1de541ed3ac4e834c5af96becc0f452bf1c4c75f968f6517ec62b6c3b4d8fcf"
+    },
+    "observed/include/Graph.h": {
+      "path": "include/Graph.h",
+      "sha256": "ee6e2b6a1292cf5f4a823e84d094218b1a604695dc64409210788eaa2b1c1d7f"
+    },
+    "observed/include/LargestReuseAudit.h": {
+      "path": "src/classic/LargestReuseAudit.h",
+      "sha256": "d365f3a721f1e12e4f55c2c8e6f57d11910314015ceee31c387833bd3b81b5aa"
+    },
+    "observed/include/LstItmAndValIdxdMaxPriQue.h": {
+      "path": "src/classic/LstItmAndValIdxdMaxPriQue.h",
+      "sha256": "918a50505f01e75042cf269c762e4eb0e36f0f9c7bcf3466b59ea26a80e08349"
+    },
+    "observed/include/LstItmAndValIdxdMinPriQue.h": {
+      "path": "src/classic/LstItmAndValIdxdMinPriQue.h",
+      "sha256": "301245e07210f8a16b9befdd643b64cee2b3e0b5b65b6035a866fc3b53e3fed7"
+    },
+    "observed/include/LstItmIdxdQue.h": {
+      "path": "src/classic/LstItmIdxdQue.h",
+      "sha256": "674bcb4ea38c51e5d2a17c1cbc727711e514de1805d50f649df742cc9c4a855c"
+    },
+    "observed/include/LstItmQue.h": {
+      "path": "src/classic/LstItmQue.h",
+      "sha256": "bb9fdf2bc7a8de0694bbb7ae946377a67509072c4046ebfc6a31fa8fb472fd2a"
+    },
+    "observed/include/LstItmStk.h": {
+      "path": "src/classic/LstItmStk.h",
+      "sha256": "264ab1bf988553b81ad0982586880a6dbe218b5ea5ee98ab436006722c0198ae"
+    },
+    "observed/include/MatchingEngine.h": {
+      "path": "experiments/observed/include/MatchingEngine.h",
+      "sha256": "b61c182336d37b72c992d5cf359e7d4baf0954b414651be7a0aeb739ae52699d"
+    },
+    "observed/include/MembershipReuseAudit.h": {
+      "path": "src/classic/MembershipReuseAudit.h",
+      "sha256": "99ba5bb1c82c7b1f1746ea6565a1173f8176707bba2776c49157e8e2f58a02de"
+    },
+    "observed/include/MonotoneSupport.inc": {
+      "path": "src/classic/MonotoneSupport.inc",
+      "sha256": "ba194e7db0997a77a251834a13c9efe6ab32efd5776705960984d3972f3853c5"
+    },
+    "observed/include/MonotoneSupportAudit.h": {
+      "path": "src/classic/MonotoneSupportAudit.h",
+      "sha256": "30e7984e2266efe96ed01f83cf3b1f99d93cb326bc427f28d9051a491bc9613c"
+    },
+    "observed/include/NcaMeasurement.h": {
+      "path": "experiments/observed/include/NcaMeasurement.h",
+      "sha256": "0d4ad0836a18e3ee0c2dba45d073a6ad62115a639d53b2072824fc22740ec552"
+    },
+    "observed/include/QueuedRowPopulation.h": {
+      "path": "src/classic/QueuedRowPopulation.h",
+      "sha256": "5ea69e6fbbe9357a3f56b4addc326aa70aa8d99e490e9b6076a19c6aeaf9340b"
+    },
+    "observed/include/RestartAudit.h": {
+      "path": "experiments/observed/include/RestartAudit.h",
+      "sha256": "7f269ee60fee591f6e8d090b691201a6fc7d371b4f88e6303bb9893fe3e2f8e5"
+    },
+    "observed/include/ScalingFastMWPM.h": {
+      "path": "src/scaling/ScalingFastMWPM.h",
+      "sha256": "3d949e92d0f2aa7f48f0c3323d219b8b545797d816547f558a176c7fdf68c6c5"
+    },
+    "observed/include/ScalingMatching.h": {
+      "path": "experiments/observed/include/ScalingMatching.h",
+      "sha256": "9eaaf56a01dc1e9e979062f20c4930827259ce641c86b8075f8b86100400b653"
+    },
+    "observed/include/ScalingPhaseAudit.h": {
+      "path": "experiments/observed/include/ScalingPhaseAudit.h",
+      "sha256": "682efdfea6150b7f6cf2bd430ddc518cd6e6f417d8342bb46b722931c22ab003"
+    },
+    "observed/include/ScalingS5Engine.h": {
+      "path": "src/scaling/ScalingS5Engine.h",
+      "sha256": "e26f04fc685b721fca9b62898b5d30cc7897fe32a08e4976afc00fdef478d6cb"
+    },
+    "observed/include/SplitFindmin.h": {
+      "path": "src/scaling/SplitFindmin.h",
+      "sha256": "37cdd80daa1a74f466b7894a641032b5c3d847b159c1f9d48efada4d86b84177"
+    },
+    "observed/include/Stats.h": {
+      "path": "src/classic/Stats.h",
+      "sha256": "c2840705a054697ad7b7ad95e46a368bf9b03c6082c70f72ee43f21ea560a596"
+    },
+    "observed/include/Timer.h": {
+      "path": "src/classic/Timer.h",
+      "sha256": "60e4c9a818728b3dd5c0c8367837abc456d9c0f6fec46b0584ba1ce1e4edb11b"
+    },
+    "observed/include/TwinCleanupAudit.h": {
+      "path": "src/classic/TwinCleanupAudit.h",
+      "sha256": "52d58b28008d7cbb45e62ded7887cfc38e56e7db4592a9281902887bff7c5b09"
+    },
+    "observed/include/Types.h": {
+      "path": "include/Types.h",
+      "sha256": "274dbcb09808b8b1f68f43c374b87898e4ad3fa88d765d655e5fc6170c94789f"
+    },
+    "observed/include/Utility.h": {
+      "path": "include/Utility.h",
+      "sha256": "ff6bd7d17b6ff6dcf9514af71bc5f7461574c4c88285e2ec1cbca3c6fc0b8c69"
+    },
+    "observed/include/VecItmQue.h": {
+      "path": "src/classic/VecItmQue.h",
+      "sha256": "45b84e8262848f0276d6b7924b8d08569f2fb0c95c040d8629092e35de0e02fa"
+    },
+    "observed/include/VecItmStk.h": {
+      "path": "src/classic/VecItmStk.h",
+      "sha256": "490bea112d5a2ff90309421a8d27c2f13af7b7e22f8883303a0e83debddd766c"
+    },
+    "observed/include/bounded_section4_nca.h": {
+      "path": "experiments/observed/include/bounded_section4_nca.h",
+      "sha256": "8a583e1439fea344a28d2abe7c5df65ce14d53455b2a59cb86235a9acf910f64"
+    },
+    "observed/include/dominant_membership_merge.h": {
+      "path": "src/classic/dominant_membership_merge.h",
+      "sha256": "5471fda1520b1a91bda7ba1f2db4ee8bfe2c432007424155b2e0ce7c5f2ec984"
+    },
+    "observed/include/fat_preorder_macro.h": {
+      "path": "src/classic/fat_preorder_macro.h",
+      "sha256": "d48863d45ca43cd43bc7b84b491f77f2bc0ff057cec8ea86c76f891e75468dba"
+    },
+    "observed/include/section4_nca.h": {
+      "path": "src/classic/section4_nca.h",
+      "sha256": "6c04d17dafb4779bee534bb62056780b6e95f7911873c143b55c41e2d6e7f576"
+    },
+    "src/Graph.cc": {
+      "path": "src/Graph.cc",
+      "sha256": "93de3da246b2539e991278b29a078561b581246014fbb2058de0dedd44dd6f0a"
+    },
+    "src/MatchingEngine.cc": {
+      "path": "experiments/src/MatchingEngine.cc",
+      "sha256": "72415f2cde8976900578714e83ff488b9a67e2ba44d373349c6a0fa35f6be774"
+    },
+    "src/Stats.cc": {
+      "path": "experiments/src/Stats.cc",
+      "sha256": "02d6124bde304e9215d68628d5bc353e980703e924f74b5ad2889ef8d4f98615"
+    },
+    "unit/gabow_nca_o1_20261125/occurrence_audit.h": {
+      "path": "tests/unit/gabow_nca_o1_20261125/occurrence_audit.h",
+      "sha256": "2ed23b4b0d2d062cf9a3d0b62cc297ce90f8bd82c604e33f4cf07b542a5d4970"
+    },
+    "unit/gabow_nca_section4_compact_20261126/test_bounded_clean.cc": {
+      "path": "tests/unit/gabow_nca_section4_compact_20261126/test_bounded_clean.cc",
+      "sha256": "ab250726f8eace9a9bf6edf4c327aa67fe769167f24ea04eb306a54195e18588"
+    }
+  },
+  "programs": {
+    "anchor-o1": {
+      "arguments": [
+        "-include",
+        "include/ConcatenableQueue.h",
+        "-include",
+        "include/MatchingEngine.h",
+        "-std=gnu++17",
+        "-O3",
+        "-DNDEBUG",
+        "-march=x86-64-v3",
+        "-mtune=generic",
+        "-fopenmp",
+        "-DMBX_NO_HOTPROF",
+        "-DMBX_NO_DIAGNOSTIC_OUTPUT",
+        "-DMBX_SHARED_D3_TIE_ORDER",
+        "-DMBX_GMG_D3_OWNERSHIP_EXPERIMENT",
+        "-DSCALING_S5_FULL_KEY_DRIVER_DISABLE",
+        "-DSCALING_EVENT_INITIAL_DISSOLUTION_FRONTIER",
+        "-DSCALING_ZERO_ROOT_CLEANUP_FRONTIER",
+        "-DMBX_NCA_SECTION4_INTEGRATION",
+        "-DMEASUREMENT_MODE=\"anchor\"",
+        "-DMEASUREMENT_PROFILE=0",
+        "-DHPC_SOURCE_COMMIT=\"e3f3b6710393c25e2512812beec6aa1d024f17e5\"",
+        "-DHPC_SOURCE_STATE=\"e3f3b6710393c25e2512812beec6aa1d024f17e5+compact-section4-27233b16e075\"",
+        "-DHPC_BUILD_CONFIG=\"O3-x86-64-v3-complete-20261201-o1-anchor\"",
+        "-Iinclude",
+        "-Icompact",
+        "-Iinclude",
+        "-Ibench",
+        "-Idriver",
+        "-Iinput",
+        "driver/measurement.cc",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "dependencies": [
+        "bench/scaling_metrics.h",
+        "bench/suite_b_matrix_market.h",
+        "compact/bounded_section4_nca.h",
+        "compact/fat_preorder_macro.h",
+        "compact/section4_nca.h",
+        "driver/cpu_audit.h",
+        "driver/measurement.cc",
+        "driver/measurement_modes.cc",
+        "include/BhpItmAndValIdxdMaxPriQue.h",
+        "include/BhpItmAndValIdxdMinPriQue.h",
+        "include/BinaryEventHeap.h",
+        "include/BlossomMerging.h",
+        "include/BucketPQ.h",
+        "include/ConcatenableQueue.h",
+        "include/FibonacciHeap.h",
+        "include/FrontierMembership.h",
+        "include/Functional.h",
+        "include/Graph.h",
+        "include/LargestReuseAudit.h",
+        "include/LstItmAndValIdxdMaxPriQue.h",
+        "include/LstItmAndValIdxdMinPriQue.h",
+        "include/LstItmIdxdQue.h",
+        "include/LstItmQue.h",
+        "include/LstItmStk.h",
+        "include/MatchingEngine.h",
+        "include/MembershipReuseAudit.h",
+        "include/MonotoneSupport.inc",
+        "include/MonotoneSupportAudit.h",
+        "include/QueuedRowPopulation.h",
+        "include/ScalingFastMWPM.h",
+        "include/ScalingMatching.h",
+        "include/ScalingS5Engine.h",
+        "include/SplitFindmin.h",
+        "include/Stats.h",
+        "include/Timer.h",
+        "include/TwinCleanupAudit.h",
+        "include/Types.h",
+        "include/Utility.h",
+        "include/VecItmQue.h",
+        "include/VecItmStk.h",
+        "include/dominant_membership_merge.h",
+        "input/suite_a_matrix_market.h",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "hpc_binary_sha256": "c5053f9f2cf92425fb1244f7658d4bd3e288548036e32d0b82f1c08c7658a275"
+    },
+    "clean-lifting": {
+      "arguments": [
+        "-include",
+        "include/ConcatenableQueue.h",
+        "-include",
+        "include/MatchingEngine.h",
+        "-std=gnu++17",
+        "-O3",
+        "-DNDEBUG",
+        "-march=x86-64-v3",
+        "-mtune=generic",
+        "-fopenmp",
+        "-DMBX_NO_HOTPROF",
+        "-DMBX_NO_DIAGNOSTIC_OUTPUT",
+        "-DMBX_SHARED_D3_TIE_ORDER",
+        "-DMBX_GMG_D3_OWNERSHIP_EXPERIMENT",
+        "-DSCALING_S5_FULL_KEY_DRIVER_DISABLE",
+        "-DSCALING_EVENT_INITIAL_DISSOLUTION_FRONTIER",
+        "-DSCALING_ZERO_ROOT_CLEANUP_FRONTIER",
+        "-DHPC_SOURCE_COMMIT=\"e3f3b6710393c25e2512812beec6aa1d024f17e5\"",
+        "-DHPC_SOURCE_STATE=\"e3f3b6710393c25e2512812beec6aa1d024f17e5+compact-section4-27233b16e075\"",
+        "-DHPC_BUILD_CONFIG=\"O3-x86-64-v3-complete-20261201-lifting-clean\"",
+        "-Iinclude",
+        "-Icompact",
+        "-Iinclude",
+        "-Ibench",
+        "-Idriver",
+        "-Iinput",
+        "driver/clean.cc",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "dependencies": [
+        "bench/suite_b_matrix_market.h",
+        "driver/clean.cc",
+        "driver/clean_base.cc",
+        "driver/cpu_audit.h",
+        "driver/input_router.h",
+        "include/BhpItmAndValIdxdMaxPriQue.h",
+        "include/BhpItmAndValIdxdMinPriQue.h",
+        "include/BinaryEventHeap.h",
+        "include/BlossomMerging.h",
+        "include/BucketPQ.h",
+        "include/ConcatenableQueue.h",
+        "include/DynamicNCA.h",
+        "include/FibonacciHeap.h",
+        "include/FrontierMembership.h",
+        "include/Functional.h",
+        "include/Graph.h",
+        "include/LargestReuseAudit.h",
+        "include/LstItmAndValIdxdMaxPriQue.h",
+        "include/LstItmAndValIdxdMinPriQue.h",
+        "include/LstItmIdxdQue.h",
+        "include/LstItmQue.h",
+        "include/LstItmStk.h",
+        "include/MatchingEngine.h",
+        "include/MembershipReuseAudit.h",
+        "include/MonotoneSupport.inc",
+        "include/MonotoneSupportAudit.h",
+        "include/QueuedRowPopulation.h",
+        "include/ScalingFastMWPM.h",
+        "include/ScalingMatching.h",
+        "include/ScalingS5Engine.h",
+        "include/SplitFindmin.h",
+        "include/Stats.h",
+        "include/Timer.h",
+        "include/TwinCleanupAudit.h",
+        "include/Types.h",
+        "include/Utility.h",
+        "include/VecItmQue.h",
+        "include/VecItmStk.h",
+        "include/dominant_membership_merge.h",
+        "input/suite_a_matrix_market.h",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "hpc_binary_sha256": "eb72ca32b4dfd63072d9672a2a1583944df685672153860d5a0b87971f780679"
+    },
+    "clean-o1": {
+      "arguments": [
+        "-include",
+        "include/ConcatenableQueue.h",
+        "-include",
+        "include/MatchingEngine.h",
+        "-std=gnu++17",
+        "-O3",
+        "-DNDEBUG",
+        "-march=x86-64-v3",
+        "-mtune=generic",
+        "-fopenmp",
+        "-DMBX_NO_HOTPROF",
+        "-DMBX_NO_DIAGNOSTIC_OUTPUT",
+        "-DMBX_SHARED_D3_TIE_ORDER",
+        "-DMBX_GMG_D3_OWNERSHIP_EXPERIMENT",
+        "-DSCALING_S5_FULL_KEY_DRIVER_DISABLE",
+        "-DSCALING_EVENT_INITIAL_DISSOLUTION_FRONTIER",
+        "-DSCALING_ZERO_ROOT_CLEANUP_FRONTIER",
+        "-DMBX_NCA_SECTION4_INTEGRATION",
+        "-DHPC_SOURCE_COMMIT=\"e3f3b6710393c25e2512812beec6aa1d024f17e5\"",
+        "-DHPC_SOURCE_STATE=\"e3f3b6710393c25e2512812beec6aa1d024f17e5+compact-section4-27233b16e075\"",
+        "-DHPC_BUILD_CONFIG=\"O3-x86-64-v3-complete-20261201-o1-clean\"",
+        "-Iinclude",
+        "-Icompact",
+        "-Iinclude",
+        "-Ibench",
+        "-Idriver",
+        "-Iinput",
+        "driver/clean.cc",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "dependencies": [
+        "bench/suite_b_matrix_market.h",
+        "compact/bounded_section4_nca.h",
+        "compact/fat_preorder_macro.h",
+        "compact/section4_nca.h",
+        "driver/clean.cc",
+        "driver/clean_base.cc",
+        "driver/cpu_audit.h",
+        "driver/input_router.h",
+        "include/BhpItmAndValIdxdMaxPriQue.h",
+        "include/BhpItmAndValIdxdMinPriQue.h",
+        "include/BinaryEventHeap.h",
+        "include/BlossomMerging.h",
+        "include/BucketPQ.h",
+        "include/ConcatenableQueue.h",
+        "include/FibonacciHeap.h",
+        "include/FrontierMembership.h",
+        "include/Functional.h",
+        "include/Graph.h",
+        "include/LargestReuseAudit.h",
+        "include/LstItmAndValIdxdMaxPriQue.h",
+        "include/LstItmAndValIdxdMinPriQue.h",
+        "include/LstItmIdxdQue.h",
+        "include/LstItmQue.h",
+        "include/LstItmStk.h",
+        "include/MatchingEngine.h",
+        "include/MembershipReuseAudit.h",
+        "include/MonotoneSupport.inc",
+        "include/MonotoneSupportAudit.h",
+        "include/QueuedRowPopulation.h",
+        "include/ScalingFastMWPM.h",
+        "include/ScalingMatching.h",
+        "include/ScalingS5Engine.h",
+        "include/SplitFindmin.h",
+        "include/Stats.h",
+        "include/Timer.h",
+        "include/TwinCleanupAudit.h",
+        "include/Types.h",
+        "include/Utility.h",
+        "include/VecItmQue.h",
+        "include/VecItmStk.h",
+        "include/dominant_membership_merge.h",
+        "input/suite_a_matrix_market.h",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "hpc_binary_sha256": "9601cb5ec7bc07c2e4d010407a0af1711a897e3a3af149960e1c1f73058bfe6d"
+    },
+    "count-o1": {
+      "arguments": [
+        "-include",
+        "observed/include/ConcatenableQueue.h",
+        "-include",
+        "observed/include/MatchingEngine.h",
+        "-std=gnu++17",
+        "-O3",
+        "-DNDEBUG",
+        "-march=x86-64-v3",
+        "-mtune=generic",
+        "-fopenmp",
+        "-DMBX_NO_HOTPROF",
+        "-DMBX_NO_DIAGNOSTIC_OUTPUT",
+        "-DMBX_SHARED_D3_TIE_ORDER",
+        "-DMBX_GMG_D3_OWNERSHIP_EXPERIMENT",
+        "-DSCALING_S5_FULL_KEY_DRIVER_DISABLE",
+        "-DSCALING_EVENT_INITIAL_DISSOLUTION_FRONTIER",
+        "-DSCALING_ZERO_ROOT_CLEANUP_FRONTIER",
+        "-DMBX_NCA_SECTION4_INTEGRATION",
+        "-DMEASUREMENT_MODE=\"count\"",
+        "-DMEASUREMENT_PROFILE=0",
+        "-DMEASUREMENT_COUNTING=1",
+        "-DMBX_GABOW_SEARCH_AUDIT",
+        "-DEVENT_OFFER_AUDIT",
+        "-DSCALING_RESTART_AUDIT",
+        "-DSCALING_RESTART_TIMING_ONLY",
+        "-DHPC_SOURCE_COMMIT=\"e3f3b6710393c25e2512812beec6aa1d024f17e5\"",
+        "-DHPC_SOURCE_STATE=\"e3f3b6710393c25e2512812beec6aa1d024f17e5+compact-section4-27233b16e075\"",
+        "-DHPC_BUILD_CONFIG=\"O3-x86-64-v3-complete-20261201-o1-count\"",
+        "-Iobserved/include",
+        "-Icompact",
+        "-Iinclude",
+        "-Ibench",
+        "-Idriver",
+        "-Iinput",
+        "driver/measurement.cc",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "dependencies": [
+        "bench/scaling_metrics.h",
+        "bench/suite_b_matrix_market.h",
+        "driver/cpu_audit.h",
+        "driver/measurement.cc",
+        "driver/measurement_modes.cc",
+        "input/suite_a_matrix_market.h",
+        "observed/include/BhpItmAndValIdxdMaxPriQue.h",
+        "observed/include/BhpItmAndValIdxdMinPriQue.h",
+        "observed/include/BinaryEventHeap.h",
+        "observed/include/BlossomMerging.h",
+        "observed/include/BucketPQ.h",
+        "observed/include/ClassicMeasurement.h",
+        "observed/include/ConcatenableQueue.h",
+        "observed/include/FibonacciHeap.h",
+        "observed/include/FrontierMembership.h",
+        "observed/include/Functional.h",
+        "observed/include/Graph.h",
+        "observed/include/LargestReuseAudit.h",
+        "observed/include/LstItmAndValIdxdMaxPriQue.h",
+        "observed/include/LstItmAndValIdxdMinPriQue.h",
+        "observed/include/LstItmIdxdQue.h",
+        "observed/include/LstItmQue.h",
+        "observed/include/LstItmStk.h",
+        "observed/include/MatchingEngine.h",
+        "observed/include/MembershipReuseAudit.h",
+        "observed/include/MonotoneSupport.inc",
+        "observed/include/MonotoneSupportAudit.h",
+        "observed/include/NcaMeasurement.h",
+        "observed/include/QueuedRowPopulation.h",
+        "observed/include/RestartAudit.h",
+        "observed/include/ScalingFastMWPM.h",
+        "observed/include/ScalingMatching.h",
+        "observed/include/ScalingPhaseAudit.h",
+        "observed/include/ScalingS5Engine.h",
+        "observed/include/SplitFindmin.h",
+        "observed/include/Stats.h",
+        "observed/include/Timer.h",
+        "observed/include/TwinCleanupAudit.h",
+        "observed/include/Types.h",
+        "observed/include/Utility.h",
+        "observed/include/VecItmQue.h",
+        "observed/include/VecItmStk.h",
+        "observed/include/bounded_section4_nca.h",
+        "observed/include/dominant_membership_merge.h",
+        "observed/include/fat_preorder_macro.h",
+        "observed/include/section4_nca.h",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "hpc_binary_sha256": "692c43b0d8dfe6a24be9f4f62e146079f863b720b7ce236c65950ee33f7b34f9"
+    },
+    "nca-detail-o1": {
+      "arguments": [
+        "-include",
+        "observed/include/ConcatenableQueue.h",
+        "-include",
+        "observed/include/MatchingEngine.h",
+        "-std=gnu++17",
+        "-O3",
+        "-DNDEBUG",
+        "-march=x86-64-v3",
+        "-mtune=generic",
+        "-fopenmp",
+        "-DMBX_NO_HOTPROF",
+        "-DMBX_NO_DIAGNOSTIC_OUTPUT",
+        "-DMBX_SHARED_D3_TIE_ORDER",
+        "-DMBX_GMG_D3_OWNERSHIP_EXPERIMENT",
+        "-DSCALING_S5_FULL_KEY_DRIVER_DISABLE",
+        "-DSCALING_EVENT_INITIAL_DISSOLUTION_FRONTIER",
+        "-DSCALING_ZERO_ROOT_CLEANUP_FRONTIER",
+        "-DMBX_NCA_SECTION4_INTEGRATION",
+        "-DMEASUREMENT_MODE=\"nca-detail\"",
+        "-DMEASUREMENT_PROFILE=1",
+        "-DMEASUREMENT_COUNTING=1",
+        "-DMBX_GABOW_SEARCH_AUDIT",
+        "-DEVENT_OFFER_AUDIT",
+        "-DSCALING_RESTART_AUDIT",
+        "-DSCALING_RESTART_TIMING_ONLY",
+        "-DMEASUREMENT_COARSE_TIMING",
+        "-DMEASUREMENT_NCA_DETAIL",
+        "-DHPC_SOURCE_COMMIT=\"e3f3b6710393c25e2512812beec6aa1d024f17e5\"",
+        "-DHPC_SOURCE_STATE=\"e3f3b6710393c25e2512812beec6aa1d024f17e5+compact-section4-27233b16e075\"",
+        "-DHPC_BUILD_CONFIG=\"O3-x86-64-v3-complete-20261201-o1-nca-detail\"",
+        "-Iobserved/include",
+        "-Icompact",
+        "-Iinclude",
+        "-Ibench",
+        "-Idriver",
+        "-Iinput",
+        "driver/measurement.cc",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "dependencies": [
+        "bench/scaling_metrics.h",
+        "bench/suite_b_matrix_market.h",
+        "driver/cpu_audit.h",
+        "driver/measurement.cc",
+        "driver/measurement_modes.cc",
+        "input/suite_a_matrix_market.h",
+        "observed/include/BhpItmAndValIdxdMaxPriQue.h",
+        "observed/include/BhpItmAndValIdxdMinPriQue.h",
+        "observed/include/BinaryEventHeap.h",
+        "observed/include/BlossomMerging.h",
+        "observed/include/BucketPQ.h",
+        "observed/include/ClassicMeasurement.h",
+        "observed/include/ConcatenableQueue.h",
+        "observed/include/FibonacciHeap.h",
+        "observed/include/FrontierMembership.h",
+        "observed/include/Functional.h",
+        "observed/include/Graph.h",
+        "observed/include/LargestReuseAudit.h",
+        "observed/include/LstItmAndValIdxdMaxPriQue.h",
+        "observed/include/LstItmAndValIdxdMinPriQue.h",
+        "observed/include/LstItmIdxdQue.h",
+        "observed/include/LstItmQue.h",
+        "observed/include/LstItmStk.h",
+        "observed/include/MatchingEngine.h",
+        "observed/include/MembershipReuseAudit.h",
+        "observed/include/MonotoneSupport.inc",
+        "observed/include/MonotoneSupportAudit.h",
+        "observed/include/NcaMeasurement.h",
+        "observed/include/QueuedRowPopulation.h",
+        "observed/include/RestartAudit.h",
+        "observed/include/ScalingFastMWPM.h",
+        "observed/include/ScalingMatching.h",
+        "observed/include/ScalingPhaseAudit.h",
+        "observed/include/ScalingS5Engine.h",
+        "observed/include/SplitFindmin.h",
+        "observed/include/Stats.h",
+        "observed/include/Timer.h",
+        "observed/include/TwinCleanupAudit.h",
+        "observed/include/Types.h",
+        "observed/include/Utility.h",
+        "observed/include/VecItmQue.h",
+        "observed/include/VecItmStk.h",
+        "observed/include/bounded_section4_nca.h",
+        "observed/include/dominant_membership_merge.h",
+        "observed/include/fat_preorder_macro.h",
+        "observed/include/section4_nca.h",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "hpc_binary_sha256": "5263b05c070b82f81168b548c15096b5c216bb5911a0974c9a09af628aa929ab"
+    },
+    "nca-unit-optimized-test_bounded_clean": {
+      "arguments": [
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Wconversion",
+        "-Wshadow",
+        "-Werror",
+        "-Icompact",
+        "-Iinclude",
+        "-O2",
+        "-DNDEBUG",
+        "unit/gabow_nca_section4_compact_20261126/test_bounded_clean.cc"
+      ],
+      "dependencies": [
+        "compact/bounded_section4_nca.h",
+        "compact/fat_preorder_macro.h",
+        "compact/section4_nca.h",
+        "include/Types.h",
+        "unit/gabow_nca_o1_20261125/occurrence_audit.h",
+        "unit/gabow_nca_section4_compact_20261126/test_bounded_clean.cc"
+      ],
+      "hpc_binary_sha256": "11b8b768fec68d64f7deb68be6a8497c9b7cc7544a8dedbe2d5e4ce7a28dc96a"
+    },
+    "oracle": {
+      "arguments": [
+        "-std=gnu++17",
+        "-O3",
+        "-DNDEBUG",
+        "-march=x86-64-v3",
+        "-mtune=generic",
+        "-fopenmp",
+        "-DMBX_NO_HOTPROF",
+        "-DMBX_NO_DIAGNOSTIC_OUTPUT",
+        "-DMBX_SHARED_D3_TIE_ORDER",
+        "-DMBX_GMG_D3_OWNERSHIP_EXPERIMENT",
+        "-DSCALING_S5_FULL_KEY_DRIVER_DISABLE",
+        "-DSCALING_EVENT_INITIAL_DISSOLUTION_FRONTIER",
+        "-DSCALING_ZERO_ROOT_CLEANUP_FRONTIER",
+        "-DHPC_SOURCE_COMMIT=\"e3f3b6710393c25e2512812beec6aa1d024f17e5\"",
+        "-DHPC_SOURCE_STATE=\"e3f3b6710393c25e2512812beec6aa1d024f17e5+compact-section4-27233b16e075\"",
+        "-DHPC_BUILD_CONFIG=\"O3-x86-64-v3-complete-20261201-independent-oracle\"",
+        "-Iinclude",
+        "-Icompact",
+        "-Iinclude",
+        "-Ibench",
+        "-Idriver",
+        "-Iinput",
+        "-I{lemon}",
+        "driver/independent.cc"
+      ],
+      "dependencies": [
+        "bench/suite_b_matrix_market.h",
+        "driver/cpu_audit.h",
+        "driver/independent.cc",
+        "driver/input_router.h",
+        "driver/oracle_base.cc",
+        "input/suite_a_matrix_market.h"
+      ],
+      "hpc_binary_sha256": "83c029ff5bdff411763a0baeac3b02f220cf493f5cc1bebe6206102fccf54a07"
+    },
+    "plain-lifting": {
+      "arguments": [
+        "-include",
+        "include/ConcatenableQueue.h",
+        "-include",
+        "include/MatchingEngine.h",
+        "-std=gnu++17",
+        "-O3",
+        "-DNDEBUG",
+        "-march=x86-64-v3",
+        "-mtune=generic",
+        "-fopenmp",
+        "-DMBX_NO_HOTPROF",
+        "-DMBX_NO_DIAGNOSTIC_OUTPUT",
+        "-DMBX_SHARED_D3_TIE_ORDER",
+        "-DMBX_GMG_D3_OWNERSHIP_EXPERIMENT",
+        "-DSCALING_S5_FULL_KEY_DRIVER_DISABLE",
+        "-DSCALING_EVENT_INITIAL_DISSOLUTION_FRONTIER",
+        "-DSCALING_ZERO_ROOT_CLEANUP_FRONTIER",
+        "-DHPC_SOURCE_COMMIT=\"e3f3b6710393c25e2512812beec6aa1d024f17e5\"",
+        "-DHPC_SOURCE_STATE=\"e3f3b6710393c25e2512812beec6aa1d024f17e5+compact-section4-27233b16e075\"",
+        "-DHPC_BUILD_CONFIG=\"O3-x86-64-v3-complete-20261201-lifting-plain\"",
+        "-Iinclude",
+        "-Icompact",
+        "-Iinclude",
+        "-Ibench",
+        "-Idriver",
+        "-Iinput",
+        "driver/logical.cc",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "dependencies": [
+        "bench/classic_event_trace.h",
+        "bench/suite_b_matrix_market.h",
+        "driver/cpu_audit.h",
+        "driver/input_router.h",
+        "driver/logical.cc",
+        "driver/trace_base.cc",
+        "include/BhpItmAndValIdxdMaxPriQue.h",
+        "include/BhpItmAndValIdxdMinPriQue.h",
+        "include/BlossomMerging.h",
+        "include/ConcatenableQueue.h",
+        "include/DynamicNCA.h",
+        "include/FibonacciHeap.h",
+        "include/FrontierMembership.h",
+        "include/Functional.h",
+        "include/Graph.h",
+        "include/LargestReuseAudit.h",
+        "include/LstItmAndValIdxdMaxPriQue.h",
+        "include/LstItmAndValIdxdMinPriQue.h",
+        "include/LstItmIdxdQue.h",
+        "include/LstItmQue.h",
+        "include/LstItmStk.h",
+        "include/MatchingEngine.h",
+        "include/MembershipReuseAudit.h",
+        "include/MonotoneSupport.inc",
+        "include/MonotoneSupportAudit.h",
+        "include/QueuedRowPopulation.h",
+        "include/Stats.h",
+        "include/Timer.h",
+        "include/TwinCleanupAudit.h",
+        "include/Types.h",
+        "include/Utility.h",
+        "include/VecItmQue.h",
+        "include/VecItmStk.h",
+        "include/dominant_membership_merge.h",
+        "input/suite_a_matrix_market.h",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "hpc_binary_sha256": "a05ec59cf7ab079350516e5fd816e1b771e7f7b233e3986dfb73125e590f2254"
+    },
+    "plain-o1": {
+      "arguments": [
+        "-include",
+        "include/ConcatenableQueue.h",
+        "-include",
+        "include/MatchingEngine.h",
+        "-std=gnu++17",
+        "-O3",
+        "-DNDEBUG",
+        "-march=x86-64-v3",
+        "-mtune=generic",
+        "-fopenmp",
+        "-DMBX_NO_HOTPROF",
+        "-DMBX_NO_DIAGNOSTIC_OUTPUT",
+        "-DMBX_SHARED_D3_TIE_ORDER",
+        "-DMBX_GMG_D3_OWNERSHIP_EXPERIMENT",
+        "-DSCALING_S5_FULL_KEY_DRIVER_DISABLE",
+        "-DSCALING_EVENT_INITIAL_DISSOLUTION_FRONTIER",
+        "-DSCALING_ZERO_ROOT_CLEANUP_FRONTIER",
+        "-DMBX_NCA_SECTION4_INTEGRATION",
+        "-DHPC_SOURCE_COMMIT=\"e3f3b6710393c25e2512812beec6aa1d024f17e5\"",
+        "-DHPC_SOURCE_STATE=\"e3f3b6710393c25e2512812beec6aa1d024f17e5+compact-section4-27233b16e075\"",
+        "-DHPC_BUILD_CONFIG=\"O3-x86-64-v3-complete-20261201-o1-plain\"",
+        "-Iinclude",
+        "-Icompact",
+        "-Iinclude",
+        "-Ibench",
+        "-Idriver",
+        "-Iinput",
+        "driver/logical.cc",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "dependencies": [
+        "bench/classic_event_trace.h",
+        "bench/suite_b_matrix_market.h",
+        "compact/bounded_section4_nca.h",
+        "compact/fat_preorder_macro.h",
+        "compact/section4_nca.h",
+        "driver/cpu_audit.h",
+        "driver/input_router.h",
+        "driver/logical.cc",
+        "driver/trace_base.cc",
+        "include/BhpItmAndValIdxdMaxPriQue.h",
+        "include/BhpItmAndValIdxdMinPriQue.h",
+        "include/BlossomMerging.h",
+        "include/ConcatenableQueue.h",
+        "include/FibonacciHeap.h",
+        "include/FrontierMembership.h",
+        "include/Functional.h",
+        "include/Graph.h",
+        "include/LargestReuseAudit.h",
+        "include/LstItmAndValIdxdMaxPriQue.h",
+        "include/LstItmAndValIdxdMinPriQue.h",
+        "include/LstItmIdxdQue.h",
+        "include/LstItmQue.h",
+        "include/LstItmStk.h",
+        "include/MatchingEngine.h",
+        "include/MembershipReuseAudit.h",
+        "include/MonotoneSupport.inc",
+        "include/MonotoneSupportAudit.h",
+        "include/QueuedRowPopulation.h",
+        "include/Stats.h",
+        "include/Timer.h",
+        "include/TwinCleanupAudit.h",
+        "include/Types.h",
+        "include/Utility.h",
+        "include/VecItmQue.h",
+        "include/VecItmStk.h",
+        "include/dominant_membership_merge.h",
+        "input/suite_a_matrix_market.h",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "hpc_binary_sha256": "3cf88b958f1ae54383c95a72bb952c03b2fa3432772e20575e437ec06d11aa0f"
+    },
+    "profile-o1": {
+      "arguments": [
+        "-include",
+        "observed/include/ConcatenableQueue.h",
+        "-include",
+        "observed/include/MatchingEngine.h",
+        "-std=gnu++17",
+        "-O3",
+        "-DNDEBUG",
+        "-march=x86-64-v3",
+        "-mtune=generic",
+        "-fopenmp",
+        "-DMBX_NO_HOTPROF",
+        "-DMBX_NO_DIAGNOSTIC_OUTPUT",
+        "-DMBX_SHARED_D3_TIE_ORDER",
+        "-DMBX_GMG_D3_OWNERSHIP_EXPERIMENT",
+        "-DSCALING_S5_FULL_KEY_DRIVER_DISABLE",
+        "-DSCALING_EVENT_INITIAL_DISSOLUTION_FRONTIER",
+        "-DSCALING_ZERO_ROOT_CLEANUP_FRONTIER",
+        "-DMBX_NCA_SECTION4_INTEGRATION",
+        "-DMEASUREMENT_MODE=\"profile\"",
+        "-DMEASUREMENT_PROFILE=1",
+        "-DMEASUREMENT_COUNTING=1",
+        "-DMBX_GABOW_SEARCH_AUDIT",
+        "-DEVENT_OFFER_AUDIT",
+        "-DSCALING_RESTART_AUDIT",
+        "-DSCALING_RESTART_TIMING_ONLY",
+        "-DMEASUREMENT_COARSE_TIMING",
+        "-DHPC_SOURCE_COMMIT=\"e3f3b6710393c25e2512812beec6aa1d024f17e5\"",
+        "-DHPC_SOURCE_STATE=\"e3f3b6710393c25e2512812beec6aa1d024f17e5+compact-section4-27233b16e075\"",
+        "-DHPC_BUILD_CONFIG=\"O3-x86-64-v3-complete-20261201-o1-profile\"",
+        "-Iobserved/include",
+        "-Icompact",
+        "-Iinclude",
+        "-Ibench",
+        "-Idriver",
+        "-Iinput",
+        "driver/measurement.cc",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "dependencies": [
+        "bench/scaling_metrics.h",
+        "bench/suite_b_matrix_market.h",
+        "driver/cpu_audit.h",
+        "driver/measurement.cc",
+        "driver/measurement_modes.cc",
+        "input/suite_a_matrix_market.h",
+        "observed/include/BhpItmAndValIdxdMaxPriQue.h",
+        "observed/include/BhpItmAndValIdxdMinPriQue.h",
+        "observed/include/BinaryEventHeap.h",
+        "observed/include/BlossomMerging.h",
+        "observed/include/BucketPQ.h",
+        "observed/include/ClassicMeasurement.h",
+        "observed/include/ConcatenableQueue.h",
+        "observed/include/FibonacciHeap.h",
+        "observed/include/FrontierMembership.h",
+        "observed/include/Functional.h",
+        "observed/include/Graph.h",
+        "observed/include/LargestReuseAudit.h",
+        "observed/include/LstItmAndValIdxdMaxPriQue.h",
+        "observed/include/LstItmAndValIdxdMinPriQue.h",
+        "observed/include/LstItmIdxdQue.h",
+        "observed/include/LstItmQue.h",
+        "observed/include/LstItmStk.h",
+        "observed/include/MatchingEngine.h",
+        "observed/include/MembershipReuseAudit.h",
+        "observed/include/MonotoneSupport.inc",
+        "observed/include/MonotoneSupportAudit.h",
+        "observed/include/NcaMeasurement.h",
+        "observed/include/QueuedRowPopulation.h",
+        "observed/include/RestartAudit.h",
+        "observed/include/ScalingFastMWPM.h",
+        "observed/include/ScalingMatching.h",
+        "observed/include/ScalingPhaseAudit.h",
+        "observed/include/ScalingS5Engine.h",
+        "observed/include/SplitFindmin.h",
+        "observed/include/Stats.h",
+        "observed/include/Timer.h",
+        "observed/include/TwinCleanupAudit.h",
+        "observed/include/Types.h",
+        "observed/include/Utility.h",
+        "observed/include/VecItmQue.h",
+        "observed/include/VecItmStk.h",
+        "observed/include/bounded_section4_nca.h",
+        "observed/include/dominant_membership_merge.h",
+        "observed/include/fat_preorder_macro.h",
+        "observed/include/section4_nca.h",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "hpc_binary_sha256": "809fe1a9225f0b8a9feb9a682909f5a90146007b2ed5b6314c4481a7195b8e0e"
+    },
+    "trace-o1": {
+      "arguments": [
+        "-include",
+        "include/ConcatenableQueue.h",
+        "-include",
+        "include/MatchingEngine.h",
+        "-std=gnu++17",
+        "-O3",
+        "-DNDEBUG",
+        "-march=x86-64-v3",
+        "-mtune=generic",
+        "-fopenmp",
+        "-DMBX_NO_HOTPROF",
+        "-DMBX_NO_DIAGNOSTIC_OUTPUT",
+        "-DMBX_SHARED_D3_TIE_ORDER",
+        "-DMBX_GMG_D3_OWNERSHIP_EXPERIMENT",
+        "-DSCALING_S5_FULL_KEY_DRIVER_DISABLE",
+        "-DSCALING_EVENT_INITIAL_DISSOLUTION_FRONTIER",
+        "-DSCALING_ZERO_ROOT_CLEANUP_FRONTIER",
+        "-DMBX_NCA_SECTION4_INTEGRATION",
+        "-DMBX_CLASSIC_EVENT_TRACE",
+        "-DMBX_GABOW_SEARCH_AUDIT",
+        "-DHPC_SOURCE_COMMIT=\"e3f3b6710393c25e2512812beec6aa1d024f17e5\"",
+        "-DHPC_SOURCE_STATE=\"e3f3b6710393c25e2512812beec6aa1d024f17e5+compact-section4-27233b16e075\"",
+        "-DHPC_BUILD_CONFIG=\"O3-x86-64-v3-complete-20261201-o1-trace\"",
+        "-Iinclude",
+        "-Icompact",
+        "-Iinclude",
+        "-Ibench",
+        "-Idriver",
+        "-Iinput",
+        "driver/logical.cc",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "dependencies": [
+        "bench/classic_event_trace.h",
+        "bench/suite_b_matrix_market.h",
+        "compact/bounded_section4_nca.h",
+        "compact/fat_preorder_macro.h",
+        "compact/section4_nca.h",
+        "driver/cpu_audit.h",
+        "driver/input_router.h",
+        "driver/logical.cc",
+        "driver/trace_base.cc",
+        "include/BhpItmAndValIdxdMaxPriQue.h",
+        "include/BhpItmAndValIdxdMinPriQue.h",
+        "include/BlossomMerging.h",
+        "include/ConcatenableQueue.h",
+        "include/FibonacciHeap.h",
+        "include/FrontierMembership.h",
+        "include/Functional.h",
+        "include/Graph.h",
+        "include/LargestReuseAudit.h",
+        "include/LstItmAndValIdxdMaxPriQue.h",
+        "include/LstItmAndValIdxdMinPriQue.h",
+        "include/LstItmIdxdQue.h",
+        "include/LstItmQue.h",
+        "include/LstItmStk.h",
+        "include/MatchingEngine.h",
+        "include/MembershipReuseAudit.h",
+        "include/MonotoneSupport.inc",
+        "include/MonotoneSupportAudit.h",
+        "include/QueuedRowPopulation.h",
+        "include/Stats.h",
+        "include/Timer.h",
+        "include/TwinCleanupAudit.h",
+        "include/Types.h",
+        "include/Utility.h",
+        "include/VecItmQue.h",
+        "include/VecItmStk.h",
+        "include/dominant_membership_merge.h",
+        "input/suite_a_matrix_market.h",
+        "src/Graph.cc",
+        "src/MatchingEngine.cc",
+        "src/Stats.cc"
+      ],
+      "hpc_binary_sha256": "73c72a5cb72cfd5113c4d39085e04eaca1a638489b0b8d9342956b84cf3f3b1f"
+    }
+  },
+  "source_manifest_sha256": "9f9c323d8ddb382c248879e6386adec7b3442d51bc7809ab96f7ec5e75c9f27c"
 }

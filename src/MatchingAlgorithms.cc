@@ -1,7 +1,15 @@
 #include "MatchingAlgorithms.h"
 
-// Freeze the validated shared-order/ownership policy for the three-function
-// adapter even when it is compiled without the repository's CMake target.
+// Use the December clean solver configuration even for direct builds.
+#ifndef MBX_NCA_SECTION4_INTEGRATION
+#define MBX_NCA_SECTION4_INTEGRATION 1
+#endif
+#ifndef MBX_NO_HOTPROF
+#define MBX_NO_HOTPROF 1
+#endif
+#ifndef MBX_NO_DIAGNOSTIC_OUTPUT
+#define MBX_NO_DIAGNOSTIC_OUTPUT 1
+#endif
 #ifndef MBX_SHARED_D3_TIE_ORDER
 #define MBX_SHARED_D3_TIE_ORDER 1
 #endif
@@ -9,6 +17,8 @@
 #define MBX_GMG_D3_OWNERSHIP_EXPERIMENT 1
 #endif
 #include "classic/MatchingEngine.h"
+static_assert(!Matchbox::DynamicNCA::collectsStatistics(),
+              "The public solver must use the clean constant-query NCA");
 
 // This translation unit permanently selects the practical Scaling
 // configuration used for the paper's headline experiments.

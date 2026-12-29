@@ -3,9 +3,10 @@
 C++17 research implementations of [Edmonds (GMG-style)][edmonds-paper], [Gabow][gabow-paper]
 and [Scaling][scaling-paper] for weighted undirected graphs.
 
-Edmonds and Gabow solve maximum-weight matching. Scaling implements the Hybrid
-algorithm of Ran Duan, Seth Pettie and Hsin-Hao Su for maximum-weight perfect
-matching.
+Edmonds and Gabow solve maximum-weight matching. Gabow uses a supporting
+forest with [constant-time nearest-common-ancestor queries](src/classic/bounded_section4_nca.h).
+Scaling implements the Hybrid algorithm of Ran Duan, Seth Pettie and Hsin-Hao
+Su for maximum-weight perfect matching.
 
 Paper: [An Experimental Evaluation of Maximum Weighted Matching Algorithms:
 Edmonds, Gabow, and Scaling on General Graphs](https://arxiv.org/abs/2611.36531).
@@ -46,14 +47,20 @@ Scaling reports `no-perfect-matching` when no perfect matching exists.
 
 ## Results and reproducibility
 
-[Results](results/README.md) contain tables and per-trial data for 807 timing
-runs on 102 instances. Large graph files and raw matching exports are not included.
+The [December results](results/december/README.md) include 780 timed solves on
+99 graphs, phase profiles on 45 graphs, and separate controls. The
+[November results](results/README.md) remain available for the earlier version.
 
-Reported timings use the experimental code preserved at tag
-`hpc-experiments-20261104-v3`. The current distribution includes a documented
-empty-row pointer repair made after those experiments. See
-[PROVENANCE.md](PROVENANCE.md) for source identity, validation, build settings
-and limitations. LEMON was an independent oracle to confirm the maximum matching weight for all graphs.
+The library and the [original benchmark](experiments/README.md) use the same
+solver sources. To verify the files and reproduce the December tables:
+
+```bash
+python3 experiments/paper.py
+python3 results/december/check_results.py
+```
+
+See [provenance](PROVENANCE.md) for build settings and independent LEMON checks.
+Large graphs and raw matching exports are not included.
 
 ## Citation
 

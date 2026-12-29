@@ -24,3 +24,18 @@ include/Graph.h -text
 include/Types.h -text
 include/Functional.h -text
 include/Utility.h -text
+experiments/bench/** -text
+experiments/driver/** -text
+experiments/input/** -text
+experiments/src/** -text
+experiments/observed/** -text
+experiments/fixtures/** -text
+tests/unit/** -text
+
+# Preserve the measured files' original indentation and line endings. Their
+# bytes are checked by SHA-256, including trailing spaces and final newlines.
+experiments/observed/include/** -whitespace
+experiments/src/MatchingEngine.cc -whitespace
+experiments/bench/scaling_metrics.h -whitespace
+# Tab delimiters on empty final columns are significant.
+results/december/*.tsv whitespace=-blank-at-eol

@@ -62,7 +62,14 @@ inline long double profNow() {
 #include "BhpItmAndValIdxdMaxPriQue.h"
 #include "Timer.h"
 #include "ConcatenableQueue.h"
+#ifdef MBX_NCA_SECTION4_INTEGRATION
+#include "bounded_section4_nca.h"
+#else
 #include "DynamicNCA.h"
+#endif
+#ifdef MBX_NCA_SECTION4_COMPONENT_AUDIT
+#include "component_audit.h"
+#endif
 #include "BlossomMerging.h"
 #include "QueuedRowPopulation.h"
 #include "FrontierMembership.h"
@@ -1436,6 +1443,9 @@ inline void FastMatchingEngineV2::init(const Graph& graph)
     mSupportOwnerStamp.assign(mNumVtxs+1,0);mSupportOwnerEpoch=0;
     mSupportSingleton.assign(1,0);
     for(Size v=0;v<mNumVtxs;++v){mSupportHead[v]=v;mSupportTreeOf[v]=v;}
+#ifdef MBX_NCA_SECTION4_COMPONENT_AUDIT
+    gabow_nca_section4::component_audit().reset(mNumVtxs);
+#endif
 
   }
 
@@ -2739,6 +2749,9 @@ inline void FastMatchingEngineV2::retireGabowForestVertex(Size v)
   if (mBackend != kGabow2018 || !mGabowDeepForest ||
       v >= mNumVtxs || v >= mInT.size() || !mInT[v]) return;
   mInT[v] = 0;
+#ifdef MBX_NCA_SECTION4_INTEGRATION
+  mAuxNCA.retire(v);
+#endif
 #ifdef MBX_GABOW_SEARCH_AUDIT
   ++mAudRetires;
 #endif

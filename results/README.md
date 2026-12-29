@@ -1,5 +1,8 @@
 # Verified November 2026 results
 
+This is the historical dataset for the binary-lifting implementation.
+See [December results](december/README.md) for the constant-query version.
+
 Compact derived records from timing job **2370439**, cross-checked against the
 complete raw result archive on 2026-11-13. The 10.04 GB archive, full matching
 exports and large graph files are deliberately not committed here.

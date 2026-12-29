@@ -1,0 +1,62 @@
+{
+  "archive_sha256": "d89c4b75d17a059687211c401d6524a4f5028843d193df999d618fcd6aab863b",
+  "files": {
+    "anchor_overhead.tsv": {
+      "rows": 107,
+      "sha256": "6ae02e790801972fbd523b34e9beb74e4da3cfb2c8d4ba1f15538b649985ebb5"
+    },
+    "classic_physical_work.tsv": {
+      "rows": 90,
+      "sha256": "f86173bcd747f7569f06f49d53e72987027d0d2c5ea85b0a3fa1d03f268a64ce"
+    },
+    "clean_timings.tsv": {
+      "rows": 818,
+      "sha256": "f097f913b8792129476aecf68e331ae5d33418b521aa252898a780188d654fc3"
+    },
+    "diagnostics.tsv": {
+      "rows": 198,
+      "sha256": "0882ffc798102697393a3357bc4cf8b23bcfd3bee70450aef88f0fa630fa1f71"
+    },
+    "exclusive_phases.tsv": {
+      "rows": 5022,
+      "sha256": "8a5a7bbbc9bff51c303492581230f01e9f90a85d5d26be7cdb1e960fcd466664"
+    },
+    "graphs.tsv": {
+      "rows": 115,
+      "sha256": "b0a492216e849cc53e3a6619847b5749bc881bc0321fe38c979ae44cba891ea1"
+    },
+    "nca_counts.tsv": {
+      "rows": 90,
+      "sha256": "6cdffef80d6964cd37a51749d4a0fb180574c285b26bdd7586d2c78e2dc67ab0"
+    },
+    "nca_detail.tsv": {
+      "rows": 6,
+      "sha256": "4ee859978a1126875453be2e2d39d7c8a82eb0e6835320c4844d624faa52642a"
+    },
+    "oracles.tsv": {
+      "rows": 165,
+      "sha256": "a0571981538cde4a8fe93ed0661f18a06de67f5c2318dacdc33c653a20fcc3c9"
+    },
+    "phase_medians.tsv": {
+      "rows": 1674,
+      "sha256": "8da25730da334ae0d4edf57086e3860a7184a208b98bf64c6980b06a4960d807"
+    },
+    "process_summary.tsv": {
+      "rows": 1755,
+      "sha256": "d891ebd93c11e9b3aa35dd6a8f3f9e44501d06d193a9a2b0154d9e95e11e6770"
+    },
+    "scaling_checkpoints.tsv": {
+      "rows": 1468,
+      "sha256": "742ed30fa934b0d9f056edd2c2a31d123a4b1728e3d2ffa63c39c9dc043d6a1d"
+    },
+    "scaling_inherited_scale.tsv": {
+      "rows": 2935,
+      "sha256": "93f1b92a5df5c3def406c34830853e4e309ad98434bcea20c7fad092284e7405"
+    },
+    "scaling_operation_totals.tsv": {
+      "rows": 101,
+      "sha256": "42de221f24ca12ad0ea23ca0a1d9d1951f0c7c9adae32cd0cc9a848f0577241c"
+    }
+  },
+  "schema": "mwm-december-v1"
+}

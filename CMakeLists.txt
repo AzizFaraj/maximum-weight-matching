@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.20)
 
-project(MaximumWeightMatchingAlgorithms VERSION 1.0.0 LANGUAGES CXX)
+project(MaximumWeightMatchingAlgorithms VERSION 1.1.0 LANGUAGES CXX)
 
 include(CTest)
 
@@ -18,6 +18,7 @@ target_compile_features(mwm_algorithms PUBLIC cxx_std_17)
 target_compile_definitions(mwm_algorithms PRIVATE
   MBX_NO_HOTPROF
   MBX_NO_DIAGNOSTIC_OUTPUT
+  MBX_NCA_SECTION4_INTEGRATION
   MBX_SHARED_D3_TIE_ORDER=1
   MBX_GMG_D3_OWNERSHIP_EXPERIMENT=1
   SCALING_S5_FULL_KEY_DRIVER_DISABLE=1
@@ -74,8 +75,8 @@ if(BUILD_TESTING)
   if(Python3_Interpreter_FOUND)
     add_test(NAME frozen_source_identity
       COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_source_identity.py")
-    add_test(NAME post_campaign_repair_provenance
-      COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_repair_provenance.py")
+    add_test(NAME frozen_source_negative_checks
+      COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_manifest_guards.py")
   endif()
 
   add_executable(test_exact_algorithms tests/test_exact_algorithms.cc)
@@ -95,6 +96,12 @@ if(BUILD_TESTING)
   add_executable(test_empty_rows tests/test_empty_rows.cc)
   target_link_libraries(test_empty_rows PRIVATE mwm_algorithms)
   add_test(NAME empty_row_regression COMMAND test_empty_rows)
+
+  # Same deterministic retirement / re-entry test as the December release gate.
+  add_executable(test_nca tests/unit/gabow_nca_section4_compact_20261126/test_bounded_clean.cc)
+  target_include_directories(test_nca PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/src/classic")
+  target_link_libraries(test_nca PRIVATE mwm_algorithms)
+  add_test(NAME compact_nca COMMAND test_nca)
 
   if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
     # Keep assertion-based correctness gates active in Release builds.

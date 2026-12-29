@@ -41,6 +41,7 @@ jobs:
       - name: Verify frozen sources and result tables
         run: |
           python3 tests/test_source_identity.py
+          python3 results/december/check_results.py
           python3 results/check_results.py --write-tables
           git diff --exit-code -- results/TABLES.md
 
@@ -59,6 +60,8 @@ jobs:
         run: cmake --build build-paper --parallel 2
       - name: Test
         run: ctest --test-dir build-paper --output-on-failure
+      - name: Rebuild December benchmark and check all three solvers
+        run: python3 experiments/paper.py --build clean-o1 --smoke
 
   sanitizers:
     runs-on: ubuntu-latest

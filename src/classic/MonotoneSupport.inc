@@ -76,6 +76,9 @@ inline void FastMatchingEngineV2::supportAdd(
 #endif
   mInT[v]=1;mBM.set_depth(v,mAuxNCA.depth(v));
   mSupportTreeOf[v]=tree;mSupportNext[v]=mSupportHead[tree];mSupportHead[tree]=v;
+#ifdef MBX_NCA_SECTION4_COMPONENT_AUDIT
+  gabow_nca_section4::component_audit().add(tree,v,parent);
+#endif
   if(singleton){mSupportSingleton[0]=v;mBM.make_blossom(mSupportSingleton);}
   if(kind==0)MS_ADD(innerAdds,1);else if(kind==1)MS_ADD(outerAdds,1);else MS_ADD(shrinkAdds,1);
 }
@@ -205,6 +208,9 @@ inline void FastMatchingEngineV2::supportRetireTree(Size tree)
   // All consumed owners are fully gone before generation-guarded twin
   // cleanup and refresh. Other trees' forests/owners are not reset.
   supportRepublish();MS_ADD(retiredTrees,1);
+#ifdef MBX_NCA_SECTION4_COMPONENT_AUDIT
+  gabow_nca_section4::component_audit().retire(tree);
+#endif
 }
 
 inline void FastMatchingEngineV2::supportVerifyStable(const char* where) const
